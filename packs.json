@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "name": "Manchester united",
+  "price": 30,
+  "players": [
+   [
+    "علی بابالویان",
+    99,
+    "GK",
+    0
+   ]
+  ]
+ }
+]
